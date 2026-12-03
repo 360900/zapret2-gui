@@ -30,7 +30,7 @@ Pick the line for your system. All packages are also on the [releases page](http
 
 | System | Command |
 |---|---|
-| Arch, CachyOS, Manjaro, EndeavourOS | `sudo pacman -U https://github.com/360900/zapret2-gui/releases/latest/download/zapret2-gui.pkg.tar.zst` |
+| Arch, CachyOS, Manjaro, EndeavourOS | `curl -LO https://github.com/360900/zapret2-gui/releases/latest/download/zapret2-gui.pkg.tar.zst && sudo pacman -U zapret2-gui.pkg.tar.zst` |
 | Debian 12+, Ubuntu 24.04+, Mint 22+, Pop!_OS | `curl -LO https://github.com/360900/zapret2-gui/releases/latest/download/zapret2-gui.deb && sudo apt install ./zapret2-gui.deb` |
 | Fedora, RHEL 10, Alma, Rocky | `sudo dnf install https://github.com/360900/zapret2-gui/releases/latest/download/zapret2-gui.rpm` |
 | openSUSE Tumbleweed | `sudo zypper install --allow-unsigned-rpm https://github.com/360900/zapret2-gui/releases/latest/download/zapret2-gui.rpm` |

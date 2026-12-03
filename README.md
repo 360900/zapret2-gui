@@ -41,7 +41,7 @@ Then open **Zapret2** from your app menu. On first start it asks for your passwo
 
 ### Install script
 
-Works on any distro with apt, pacman, dnf, zypper, eopkg, apk or xbps. Installs the dependencies, sets up zapret2 and opens the app.
+Works on any distro with apt, pacman, dnf, zypper, eopkg or apk. Installs the dependencies, sets up zapret2 and opens the app.
 
 ```sh
 git clone https://github.com/360900/zapret2-gui.git

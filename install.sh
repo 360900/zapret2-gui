@@ -62,8 +62,6 @@ install_deps() {
 		$SUDO eopkg -y install python3 python-gobject libgtk-4 libadwaita curl nftables polkit procps bind-utils
 	elif have apk; then
 		$SUDO apk add python3 py3-gobject3 gtk4.0 libadwaita curl nftables polkit procps bind-tools
-	elif have xbps-install; then
-		$SUDO xbps-install -Sy python3 python3-gobject gtk4 libadwaita curl nftables polkit procps-ng bind-utils
 	else
 		return 1
 	fi

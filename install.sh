@@ -57,7 +57,7 @@ install_deps() {
 		$SUDO dnf install -y python3 python3-gobject gtk4 libadwaita curl nftables polkit procps-ng bind-utils
 	elif have zypper; then
 		$SUDO zypper --non-interactive install python3 python3-gobject python3-gobject-Gdk \
-			typelib-1_0-Gtk-4_0 typelib-1_0-Adw-1 curl nftables polkit procps bind-utils
+			typelib-1_0-Gtk-4_0 typelib-1_0-Adw-1 curl nftables /usr/bin/pkexec procps bind-utils
 	elif have eopkg; then
 		$SUDO eopkg -y install python3 python-gobject libgtk-4 libadwaita curl nftables polkit procps bind-utils
 	elif have apk; then
